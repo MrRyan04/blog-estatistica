@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material de Estudo | Estatística Aplicada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Estatística Aplicada</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="material.html" class="active">Material de Estudo</a></li>
+                    <li><a href="mapa.html">Mapa Mental</a></li>
+                    <li><a href="videos.html">Vídeos</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Material de Estudo e Fórmulas</h1>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">1. Fundamentos, Conceitos e Estatística Descritiva</h2>
+            <div class="card-content">
+
+                <h3 class="sub-title">Classificação de Variáveis</h3>
+                <div class="grid-areas">
+                    <div class="area-box">
+                        <h4>Qualitativas (Atributos)</h4>
+                        <p><strong>Nominal:</strong> Sem ordenação (ex: estado civil, cor dos cabelos, tipo sanguíneo).</p>
+                        <p style="margin-top: 0.5rem;"><strong>Ordinal:</strong> Com ordem lógica (ex: nível de escolaridade, classe social).</p>
+                    </div>
+                    <div class="area-box">
+                        <h4>Quantitativas (Numéricas)</h4>
+                        <p><strong>Discreta:</strong> Contagens, valores inteiros (ex: número de filhos, de clientes).</p>
+                        <p style="margin-top: 0.5rem;"><strong>Contínua:</strong> Medidas em intervalos reais (ex: peso, altura, tempo).</p>
+                    </div>
+                </div>
+
+                <h3 class="sub-title">Organização e Distribuição de Frequências</h3>
+                <p><strong>Dados Brutos e ROL:</strong> O ROL é o arranjo dos dados em ordem crescente ou decrescente para facilitar a visualização de valores extremos.</p>
+                <p><strong>Classes e Amostras:</strong> A amplitude total é dada por <code>AT = x max - xmin</code>. O número de classes (<code>n</code>) pode ser estimado pela Regra de Sturges: <code>n ≈ 1 + 3.3 * log10(N)</code>.</p>
+                <p><strong>Tipos de Frequência:</strong> Absoluta (<code>fi</code>), Relativa (<code>fri = fi / N</code>), Acumulada (<code>Fi</code>) e Percentual (<code>Pi = fri * 100%</code>).</p>
+
+                <h3 class="sub-title">Medidas de Posição e Dispersão</h3>
+                <div class="formula-card">
+                    <p><strong>Média Aritmética:</strong></p>
+                    <div class="math-formula">x̄ = Σ(x_i) / n</div>
+                </div>
+                <div class="formula-card">
+                    <p><strong>Variância e Desvio-Padrão:</strong> Medem o grau de dispersão dos dados em relação à média.</p>
+                    <div class="math-formula">s² = [ Σ(x_i - x̄)² ] / (n - 1) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; s = √s²</div>
+                </div>
+                <div class="formula-card">
+                    <p><strong>Coeficiente de Variação (CV):</strong></p>
+                    <div class="math-formula">CV = (s / x̄) * 100%</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">2. Probabilidade e Probabilidade Condicional</h2>
+            <div class="card-content">
+                <h3 class="sub-title">Operações com Eventos</h3>
+                <p><strong>União (A ∪ B):</strong> Significa o evento "A ou B" ocorrendo.</p>
+                <p><strong>Intersecção (A ∩ B):</strong> Significa o evento "A e B" ocorrendo simultaneamente.</p>
+
+                <h3 class="sub-title">Probabilidade Condicional</h3>
+                <p>A probabilidade de um evento A ocorrer dado que o evento B já ocorreu é calculada por:</p>
+                <div class="formula-card">
+                    <div class="math-formula">P(A | B) = P(A ∩ B) / P(B)</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">3. Variáveis Aleatórias e Distribuição de Probabilidade</h2>
+            <div class="card-content">
+                <h3 class="sub-title">Modelos Discretos Clássicos</h3>
+                <p><strong>Distribuição Binomial:</strong> Usada em <em>n</em> ensaios independentes com probabilidade de sucesso <em>p</em> constante.</p>
+                <div class="formula-card">
+                    <div class="math-formula">P(X = k) = C(n,k) * p^k * (1 - p)^(n - k)</div>
+                </div>
+
+                <p><strong>Distribuição de Poisson:</strong> Usada para contagem de eventos em intervalos de tempo ou espaço com taxa média λ.</p>
+                <div class="formula-card">
+                    <div class="math-formula">P(X = k) = [ e^(-λ) * λ^k ] / k!</div>
+                </div>
+
+                <h3 class="sub-title">Modelo Contínuo Clássico (Distribuição Normal)</h3>
+                <p>Caracterizada pela curva em forma de sino, definida pela média (μ) e desvio-padrão (σ). Para calcular probabilidades, utiliza-se a padronização para a Normal Padrão (Z):</p>
+                <div class="formula-card">
+                    <div class="math-formula">Z = (x - μ) / σ</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">4. Correlação e Regressão Linear</h2>
+            <div class="card-content">
+                <h3 class="sub-title">Coeficiente de Correlação de Pearson (r)</h3>
+                <p>Mede a força e a direção da relação linear entre duas variáveis, variando de -1 a +1.</p>
+
+                <h3 class="sub-title">Reta de Regressão Ajustada</h3>
+                <p>Utilizada para estimar e extrapolar valores de y com base em x:</p>
+                <div class="formula-card">
+                    <div class="math-formula">ŷ = a + b*x</div>
+                </div>
+             </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Blog de Estatística Aplicada. Desenvolvido por Ryan Menezes.</p>
+    </footer>
+
+</body>
+</html>
